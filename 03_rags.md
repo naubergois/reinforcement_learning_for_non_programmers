@@ -9,7 +9,7 @@ Sometimes AI doesn’t know everything. So we give it a **filing cabinet** (a se
 1. **Looks inside the cabinet** and finds the papers that match your question (this is **retrieval**).
 2. **Reads those papers** and then **writes an answer** using them (this is **generation**).
 
-So: **RAG = Retrieval (find the right papers) + Augmented (add that to the AI) + Generation (write the answer).**
+So: **RAG = Retrieval (find the right papers) + Augmented (add that to the AI) + Generation (write the answer).** In the **notebook** we use **LangChain** (documents, retriever, and optionally a retrieval chain with an LLM) to build a simple RAG.
 
 **Example:** You have a folder with your school rules. You ask: “Can I eat in class?” The AI finds the page about food, reads it, and says: “No, eating is not allowed in class.” It didn’t invent that — it used your papers. That’s RAG!
 

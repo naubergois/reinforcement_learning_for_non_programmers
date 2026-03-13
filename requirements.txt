@@ -1,0 +1,16 @@
+# Plotting in reinforcement learning notebooks (01, 04)
+matplotlib>=3.5.0
+
+# LangChain for agents and RAG. Notebooks use a mock when OPENAI_API_KEY is not set.
+langchain>=0.3.0
+langchain-openai>=0.2.0
+langchain-core>=0.3.0
+langchain-community>=0.3.0
+
+# Hugging Face for notebooks 07 (agents) and 08 (RAG)
+transformers>=4.30.0
+torch>=2.0.0
+
+# Optional: run and test Jupyter notebooks from the command line
+# nbformat>=5.0.0
+# nbconvert>=7.0.0

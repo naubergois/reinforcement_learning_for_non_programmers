@@ -54,6 +54,8 @@ You can do it alone or in a group. Follow the modules in order: 01 → 02 → 03
 
 ## Files in this repo
 
+### Course modules (paper exercises)
+
 | File | Content |
 |------|--------|
 | **README.md** | This file — overview and how to use the course. |
@@ -62,6 +64,20 @@ You can do it alone or in a group. Follow the modules in order: 01 → 02 → 03
 | **03_rags.md** | Hours 5–6: RAGs + 6 exercises. |
 
 **Start with** [01_reinforcement_learning.md](01_reinforcement_learning.md), then [02_agents.md](02_agents.md), then [03_rags.md](03_rags.md).
+
+### Jupyter notebooks (solutions + extensions)
+
+| Notebook | Content |
+|----------|--------|
+| [notebooks/01_reinforcement_learning_solutions.ipynb](notebooks/01_reinforcement_learning_solutions.ipynb) | Module 1 solutions using **Q-learning** (sticker game + maze). |
+| [notebooks/02_agents_solutions.ipynb](notebooks/02_agents_solutions.ipynb) | Module 2 solutions using **LangChain** + LLM (sense/goal/action, tools, goals). |
+| [notebooks/03_rags_solutions.ipynb](notebooks/03_rags_solutions.ipynb) | Module 3 solutions using **LangChain** (Document, Retriever, retrieval chain). |
+| [notebooks/04_extra_reinforcement_learning.ipynb](notebooks/04_extra_reinforcement_learning.ipynb) | **Extra** — Q-learning, exploration vs exploitation, multi-step rewards. |
+| [notebooks/05_extra_agents.ipynb](notebooks/05_extra_agents.ipynb) | **Extra** — **LangChain** (ChatOpenAI) for planning and “when to ask for help”. |
+| [notebooks/06_extra_rags.ipynb](notebooks/06_extra_rags.ipynb) | **Extra** — **LangChain** (Document, Retriever) for multiple docs, ranking, safe answers. |
+
+- **Reinforcement learning** notebooks (01, 04) use **Q-learning**.
+- **Agent** and **RAG** notebooks (02, 03, 05, 06) use **LangChain**. Set `OPENAI_API_KEY` to use a real LLM; otherwise mocks or retriever-only logic are used. Install: `pip install -r requirements.txt`
 
 ---
 

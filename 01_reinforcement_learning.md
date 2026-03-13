@@ -22,8 +22,15 @@ After many tries, you learn: “If I do *this*, I get a reward. So I’ll do *th
 | **Agent** | The “learner” (you, a robot, or a program). |
 | **Action** | Something the agent does (e.g. “step left”, “step right”). |
 | **Reward** | A small “prize” when you do something good. |
+| **Q-learning** | A way to learn: keep a table of "how good" each action is, update it with rewards, then choose the best. |
 | **Environment** | The “world” where the agent moves and acts (e.g. a board, a room). |
 | **Trial and error** | Try, see what happens, then try again with a better idea. |
+
+---
+
+## What is Q-learning? (simple, like for kids)
+
+**Q-learning** is one way a computer does reinforcement learning. The computer keeps a **little table** called **Q**: for each **situation** (state) and each **action**, the table has a number (how good that action is). When the computer tries an action, it gets a **reward** and **updates the number** in the table. After many tries, it **chooses the action with the biggest number** — that's the one it learned is best! In the sticker game, the table has three columns (one per box); the computer learns that the box that gives 3 stickers has the biggest number. In the **notebook** we use real Q-learning so you can see the Q table and watch it learn.
 
 ---
 

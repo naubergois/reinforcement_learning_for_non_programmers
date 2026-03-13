@@ -11,7 +11,7 @@ An **agent** is something that **senses** the world, **thinks** about what to do
 - **Do** = take an action (e.g. turn on the light).
 
 **Example:** A dog is an agent. It sees a ball (sense), wants to play (goal), runs to the ball (think + do).  
-**AI agents** are like that but inside a computer: they read text or see pictures, have a goal (e.g. “answer the user’s question”), and then do something (e.g. write an answer or click a button).
+**AI agents** are like that but inside a computer: they read text or see pictures, have a goal (e.g. “answer the user’s question”), and then do something (e.g. write an answer or click a button). Many AI agents use an **LLM** (a large language model) as their "brain". In the **notebook** we use **LangChain** to call the LLM (sense, goal, action; tools; planning) so you can see the agent "thinking" and answering.
 
 ---
 
@@ -24,6 +24,7 @@ An **agent** is something that **senses** the world, **thinks** about what to do
 | **Sense (or observe)** | Get information from the world (see, read, hear). |
 | **Action** | What the agent does (e.g. move, write, click). |
 | **Tool** | Something the agent can use (e.g. a calculator, a search engine). |
+| **LLM** | Large Language Model — the "brain" that reads your message and writes the agent's answer or decision. |
 
 ---
 
