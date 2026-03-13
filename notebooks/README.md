@@ -7,8 +7,8 @@
 | **01_reinforcement_learning_solutions.ipynb** | 01_reinforcement_learning.md | Q-learning (sticker game, maze), reward chart — with **plots** (Q-values, learning curve, maze path, reward per episode) and tests |
 | **02_agents_solutions.ipynb** | 02_agents.md | **LangChain** (ChatOpenAI): robot helper, tools, goals, pipeline — with tests |
 | **03_rags_solutions.ipynb** | 03_rags.md | **LangChain** (Document, Retriever, retrieval chain): filing cabinet, when RAG helps — with tests |
-| **07_agents_huggingface.ipynb** | — | **Hugging Face** (transformers): mesmo conceito de agente (sentir → objetivo → ação) com modelo FLAN-T5 ou respostas fixas |
-| **08_rags_huggingface.ipynb** | — | **Hugging Face** (transformers): RAG com busca por palavras + FLAN-T5 para gerar resposta a partir do contexto |
+| **07_agents_huggingface.ipynb** | — | **Hugging Face** (transformers): using agents (ask, get reply), FLAN-T5 or fixed responses |
+| **08_rags_huggingface.ipynb** | — | **Hugging Face** (transformers): RAG with word-based search + FLAN-T5 to generate answer from context |
 
 Run cells in order. The last cell in each notebook runs all tests for that module.
 
